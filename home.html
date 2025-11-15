@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Villa House Hunt — Find Your Home</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="nav-logo">
+      <a href="home.html"><i class="fas fa-home"></i></a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+  </nav>
+
+  <div class="search-section">
+    <div class="search-container">
+      <div class="search-bar" id="searchBar">
+        <i class="fas fa-search"></i>
+        <span>Search by location or budget...</span>
+      </div>
+      <div class="search-dropdown" id="searchDropdown">
+        <div class="search-option">📍 Location</div>
+        <div class="search-option">💰 Budget</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="properties-section">
+    <h2>Featured Rentals</h2>
+    <div class="property-grid">
+      <div class="property-card" onclick="location.href='property.html?id=1'">
+        <img src="images/promise.jpg" alt="bagik hostels">
+        <div class="card-info">
+          <h3>Promise Residences</h3>
+          <p>10000ksh/month</p>
+        </div>
+      </div>
+      
+      <div class="property-card" onclick="location.href='property.html?id=2'">
+        <img src="images/shalom.jpg" alt="perez hostels">
+        <div class="card-info">
+          <h3>Shalom Apartments</h3>
+          <p>7500ksh/month</p>
+        </div>
+      </div>
+      
+      <div class="property-card" onclick="location.href='property.html?id=3'">
+        <img src="images/grace.jpg" alt="kamanor">
+        <div class="card-info">
+          <h3>Grace Rentals</h3>
+          <p>15000 ksh/month</p>
+        </div>
+      </div>
+      
+      <div class="property-card" onclick="location.href='property.html?id=4'">
+        <img src="images/destiny.jpg" alt="prestige">
+        <div class="card-info">
+          <h3>Destiny Homes</h3>
+          <p>30000ksh/ month</p>
+        </div>
+      </div>
+      
+      <div class="property-card" onclick="location.href='property.html?id=5'">
+        <img src="images/vine.jpg" alt="peru">
+        <div class="card-info">
+          <h3>Vine House</h3>
+          <p>20000ksh/month</p>
+        </div>
+      </div>
+      
+      <div class="property-card" onclick="location.href='property.html?id=6'">
+        <img src="images/ark.jpg" alt="tela viv villa">
+        <div class="card-info">
+          <h3>Ark Apartments</h3>
+          <p>22000ksh/ month</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Villa House Hunt. Find your perfect home.</p>
+    <div class="footer-links">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+      <a href="privacy.html">Privacy</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('searchBar').addEventListener('click', () => {
+      document.getElementById('searchDropdown').classList.toggle('active');
+    });
+
+    document.addEventListener('click', (e) => {
+      const searchBar = document.getElementById('searchBar');
+      const dropdown = document.getElementById('searchDropdown');
+      if (!searchBar.contains(e.target) && !dropdown.contains(e.target)) {
+        dropdown.classList.remove('active');
+      }
+    });
+  </script>
+</body>
+</html>
